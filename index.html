@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    
+    <link rel="stylesheet" href="stryle.css">
+    
+    
+</head>
+<body>
+
+
+    <div id="menuBtn" class="toggle-btn"><i class="fa-solid fa-bars"></i></div>
+
+   
+    
+
+  
+  <aside id="sideMenu" class="side-menu">
+    <div class="logo">Yummy</div>
+    <nav>
+      <ul>
+        <li onclick="loadHome(); toggleMenu()">Home</li>
+        <li onclick="loadSearch(); toggleMenu()">Search</li>
+        <li onclick="loadCategories(); toggleMenu()">Categories</li>
+        <li onclick="loadArea(); toggleMenu()">Area</li>
+        <li onclick="loadIngredients(); toggleMenu()">Ingredients</li>
+        <li onclick="openContact(); toggleMenu()">Contact</li>
+      </ul>
+    </nav>
+  </aside>
+
+
+  <main id="mainContent" class="main-content">
+
+  
+
+    
+    <section id="listSection" class="section">
+      <div class="container">
+        <div id="mealsRow" class="row"></div>
+      </div>
+    </section>
+  
+  
+  
+
+
+
+    
+    <section id="detailSection" class="section hidden">
+      <div id="data" class="container"></div>
+    </section>
+
+<div class="container">
+     
+        
+        <div id="mealsContainer" class="grid"></div>
+    </div>
+
+    
+    <script src="main.js"></script>
+</body>
+</html>
